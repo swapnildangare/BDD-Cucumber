@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: testRunner.TestRun
+-------------------------------------------------------------------------------
+Tests run: 66, Failures: 2, Errors: 0, Skipped: 3, Time elapsed: 92.401 sec <<< FAILURE!
+Then Page Title should be "Dashboard / nopCommerce administration"(| admin@yourstore.com | admin123 |)  Time elapsed: 0.005 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:86)
+	at org.junit.Assert.assertTrue(Assert.java:41)
+	at org.junit.Assert.assertTrue(Assert.java:52)
+	at stepDefinitions.Steps.page_Title_should_be(Steps.java:54)
+	at ?.Then Page Title should be "Dashboard / nopCommerce administration"(./Features/Login.feature:18)
+
+| admin@yourstore.com | admin123 |  Time elapsed: 0.005 sec  <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:86)
+	at org.junit.Assert.assertTrue(Assert.java:41)
+	at org.junit.Assert.assertTrue(Assert.java:52)
+	at stepDefinitions.Steps.page_Title_should_be(Steps.java:54)
+	at ?.Then Page Title should be "Dashboard / nopCommerce administration"(./Features/Login.feature:18)
+
